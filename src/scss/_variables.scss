@@ -1,0 +1,87 @@
+$primary: #009639;
+$primary-hover: rgba(0, 150, 57, 0.923);
+
+$secondary: #fff;
+$secondary-hover: rgb(255, 255, 255);
+
+$title-color: #009639;
+
+$body-bg: #ffffff;
+$body-color: #010e1f; 
+
+$body-bg-dark: #010e1f;
+$body-color-dark: #f9fafb;
+
+:root {
+  --primary: #{$primary};
+  --primary-hover: #{$primary-hover};
+  --secondary: #{$secondary};
+  --secondary-hover: #{$secondary-hover};
+  --title-color: #{$title-color};
+  --font-primary: "Axiforma-Book";
+  --font-secondary: "--apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'";
+  --menu-font-family: "Axiforma-Book";
+  --custom-theme-color: #010e1f;
+
+  --bs-body-bg: #{$body-bg};
+  --bs-body-color: #{$body-color};
+  --bs-secondary-bg: #f8f9fa; 
+  --bs-secondary-color: #6c757d;
+}
+
+[data-bs-theme="dark"] {
+  --bs-body-bg: #{$body-bg-dark};
+  --bs-body-color: #{$body-color-dark};
+  --bs-secondary-bg: #2e2e2f; 
+  --bs-secondary-color: #b3b3b3;
+
+  --bs-primary: #{$primary};
+  --bs-secondary: #{$secondary};
+
+  --bs-link-color: #{$primary};
+  --bs-link-hover-color: #{$primary-hover};
+
+  --bs-primary-text-emphasis: #{$primary};
+  --bs-secondary-text-emphasis: #{$secondary};
+
+  --bs-primary-bg-subtle: #{$primary};
+  --bs-secondary-bg-subtle: #{$secondary};
+
+  --bs-primary-border-subtle: #{$primary};
+  --bs-secondary-border-subtle: #{$secondary};
+
+  --bs-carousel-control-icon-filter: none;
+  --bs-carousel-control-icon-filter-hover: none;
+}
+
+/* Theme colors */
+$theme-colors: (
+  "primary": $primary,
+  "secondary": $secondary,
+  "white": #fff,
+  "dark": #141313
+);
+
+// 1. Breakpoint Sıralaması (Küçükten Büyüğe)
+$grid-breakpoints: (
+  xs: 0,
+  sm: 36rem,
+  md: 48rem,
+  lg: 62rem,
+  xl: 75rem,     // 1200
+  xxl: 87.5rem   // 1400
+);
+
+$container-max-widths: (
+  sm: 33.75rem,
+  md: 45rem,
+  lg: 60rem,
+  xl: 71.25rem,
+  xxl: 84.375rem   
+);
+
+@media (min-width: 1600px) {
+  .container {
+    max-width: 108.75rem;
+  }
+}
